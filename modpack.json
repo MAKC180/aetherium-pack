@@ -253,6 +253,11 @@
       "size": 1791747
     },
     {
+      "path": "mods/coreprotect-24.1-neoforge-all.jar",
+      "sha1": "22e7712a53e6afc358313382e3de0ef0715ace34",
+      "size": 14855911
+    },
+    {
       "path": "mods/corpse-neoforge-1.21.1-1.1.13.jar",
       "sha1": "4f42091ef36e98e99c2f28a273ded960c0ac08bd",
       "size": 253695

@@ -13,6 +13,11 @@
       "size": 605949
     },
     {
+      "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "sha1": "80bcb46057b0f7b8c0e4995f5408d894af994257",
+      "size": 122050
+    },
+    {
       "path": "mods/BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar",
       "sha1": "870521cfaa1a4cb6c830e2409e8b9e4cf179aff2",
       "size": 98641
@@ -173,6 +178,11 @@
       "size": 131893
     },
     {
+      "path": "mods/alltheleaks-1.1.16-1.21.1-neoforge.jar",
+      "sha1": "216772b6278e0d99208517a9207721318903f1e5",
+      "size": 573753
+    },
+    {
       "path": "mods/anvilcore-10.1 Release-neoforge-1.21.1.jar",
       "sha1": "d807fa23228c5260aa85413c4eab03a577cdd255",
       "size": 104557
@@ -246,6 +256,11 @@
       "path": "mods/cloth-config-15.0.140-neoforge.jar",
       "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
       "size": 1163890
+    },
+    {
+      "path": "mods/configured-neoforge-1.21.1-2.6.3.jar",
+      "sha1": "e977d86eec39d49295df4e2c4265d6710ae065e8",
+      "size": 428793
     },
     {
       "path": "mods/copycats-3.0.4+mc.1.21.1-neoforge.jar",
@@ -443,11 +458,6 @@
       "size": 20805638
     },
     {
-      "path": "mods/ismah-5.6.3-neoforge+1.21.1.jar",
-      "sha1": "7fb645b81f9fecb9577382e873f1f2e3c104ea90",
-      "size": 60699
-    },
-    {
       "path": "mods/jei-1.21.1-neoforge-19.27.0.336.jar",
       "sha1": "d02c849e4e321e7b056a48e0242ec641560c2ab8",
       "size": 1529192
@@ -491,6 +501,11 @@
       "path": "mods/modernfix-neoforge-5.27.27+mc1.21.1.jar",
       "sha1": "52c008540c7dc2cc451f7e939a885d7462c9ae72",
       "size": 614138
+    },
+    {
+      "path": "mods/moreculling-neoforge-1.21.1-1.0.11.jar",
+      "sha1": "ea5ea2c826af8d8d4682d6cd867acb8e8ea983e7",
+      "size": 337255
     },
     {
       "path": "mods/morepropulsion-1.3.0.jar",
@@ -591,6 +606,11 @@
       "path": "mods/sids_epic_emotez_1.5.jar",
       "sha1": "1d5f54785d640a24e33b5a6a5bdbf36e09e7a29b",
       "size": 1944882
+    },
+    {
+      "path": "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+      "sha1": "6ca433df0ad08ce8413582e75dcae7619414a068",
+      "size": 483373
     },
     {
       "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",

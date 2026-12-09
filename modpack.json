@@ -598,6 +598,16 @@
       "size": 76369
     },
     {
+      "path": "mods/rokkit-2.4.jar",
+      "sha1": "e4cca3003dad1a05835fd96c3df1b68e1fb63a56",
+      "size": 1016697
+    },
+    {
+      "path": "mods/rustcat-1.0.jar",
+      "sha1": "c2a710fa04495a9e5f6b03fc981c76a700684cf5",
+      "size": 11365686
+    },
+    {
       "path": "mods/sable-neoforge-1.21.1-2.0.3.jar",
       "sha1": "f3ba9a497122ba29d9e94ebe6f9a3a3aaa5fa756",
       "size": 12889000

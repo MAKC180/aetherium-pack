@@ -133,6 +133,16 @@
       "size": 510110
     },
     {
+      "path": "mods/ScalableLux-0.1.0.1+neoforge.1cb1e91-all.jar",
+      "sha1": "d087823f3aec9e1ba5d8ec9b2888c35f95c06d4e",
+      "size": 176443
+    },
+    {
+      "path": "mods/SimpleBackups-1.21-4.0.21.jar",
+      "sha1": "35bb3b98f330e0f6d08466860157a578a1ecfca2",
+      "size": 48608
+    },
+    {
       "path": "mods/Skarts-Decorations-0.3.5.2-(1.21.1).jar",
       "sha1": "e8747ee2a8a5b78259a4b38237fa14980f08f28b",
       "size": 8095475
@@ -238,9 +248,9 @@
       "size": 13947562
     },
     {
-      "path": "mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.116.jar",
-      "sha1": "ed43c962c5162ffc660e61329a65ad6a46da1884",
-      "size": 3662294
+      "path": "mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+      "sha1": "469497c209e77742a85020845a361851f14d99e2",
+      "size": 3717706
     },
     {
       "path": "mods/cc-tweaked-1.21.1-forge-1.121.0.jar",

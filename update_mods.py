@@ -1,6 +1,7 @@
 # update_mods.py — обновляет моды на GitHub одной командой.
 # Что делает по порядку:
-#   1) запускает build_modpack.py (копирует моды из CurseForge, составляет modpack.json);
+#   1) запускает build_modpack.py (копирует моды из CurseForge, составляет modpack.json)
+#      и build_strongmine.py (бета-сборка StrongMine: мод Minecraft Stronghold, папка strongmine);
 #   2) git add + commit — сохраняет «снимок» изменений;
 #   3) git push — отправляет его на GitHub.
 # Запуск: py update_mods.py   (или двойной щелчок по файлу)
@@ -30,6 +31,11 @@ def finish(text):
 print("=== 1. Собираю сборку ===")
 if run([sys.executable, "build_modpack.py"]) != 0:
     finish("ОШИБКА: build_modpack.py не сработал. На GitHub ничего не отправлено.")
+# Бета-сборка StrongMine (мод Minecraft Stronghold) — папка strongmine
+print()
+print("=== 1б. Собираю бета-сборку StrongMine ===")
+if run([sys.executable, "build_strongmine.py"]) != 0:
+    finish("ОШИБКА: build_strongmine.py не сработал. На GitHub ничего не отправлено.")
 
 # 2) Сохраняем изменения
 print()

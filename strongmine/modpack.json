@@ -1,0 +1,12 @@
+{
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.268",
+  "files": [
+    {
+      "path": "mods/stronghold-0.1.0.jar",
+      "sha1": "f205704433f470dea0d25a2ff80451d31ba0be29",
+      "size": 458228
+    }
+  ],
+  "optional": []
+}

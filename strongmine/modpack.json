@@ -3,14 +3,44 @@
   "neoforge": "21.1.268",
   "files": [
     {
+      "path": "mods/aetherium_guard-1.0.0.jar",
+      "sha1": "de05d9ef0b38d8ce35a93340c8ee16dfa6e81944",
+      "size": 10443
+    },
+    {
       "path": "mods/lanserverproperties-1.13.2-neoforge.jar",
       "sha1": "be35dc531943b64e66295198276a0fcb38be0784",
       "size": 44799
     },
     {
       "path": "mods/stronghold-0.1.0.jar",
-      "sha1": "64b367e624ce532835c478a40f8236239097a3de",
-      "size": 826069
+      "sha1": "5890f5a87c99ba689ec2117f212af6cf535d361e",
+      "size": 826147
+    },
+    {
+      "path": "mods/xaerominimap-neoforge-1.21.1-26.4.2.jar",
+      "sha1": "21b3232e62dabcbb5bf28866481e8de2c0ccb780",
+      "size": 2185409
+    },
+    {
+      "path": "mods/xaeroworldmap-neoforge-1.21.1-1.44.2.jar",
+      "sha1": "beea95c1a2ca78e1a6ca0a0ddc7770672101fb60",
+      "size": 1418918
+    },
+    {
+      "path": "config/xaerohud.txt",
+      "sha1": "9b2b47ea69e26908152d7ed1c6f90222745dced0",
+      "size": 123
+    },
+    {
+      "path": "config/xaero/minimap/profiles/default.cfg",
+      "sha1": "4245c0135794ae834f0a13bde9e27a40623599ce",
+      "size": 3925
+    },
+    {
+      "path": "config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+      "sha1": "2e137c74eb5367475529e26f3370e87a9f20baf4",
+      "size": 685
     }
   ],
   "optional": []
